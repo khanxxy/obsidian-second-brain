@@ -1,6 +1,6 @@
 # Work Log
 
-Daily log of human and agent sessions.
+Session evidence for human and agent work.
 
 One file per day:
 
@@ -8,15 +8,26 @@ One file per day:
 YYYY-MM-DD.md
 ```
 
-Use [[!1 Work Log/template]] when creating a new day.
+If today's file is missing, create it from [[!1 Work Log/template]].
 
-This is separate from [[!2 Briefings/Index]], which is for bot outputs and reports.
+This is not a diary and not a briefing dump. Bot output belongs in [[!2 Briefings/Index]].
+
+---
+
+## Session Block
+
+```markdown
+### HH:MM - <Agent Name>: <Short title>
+**What was done:** ...
+**Result:** ...
+**Files:** path/to/file
+```
 
 ---
 
 ## What Belongs Here
 
-- Interactive agent sessions
+- Interactive human or agent sessions
 - Commits and operational changes
 - Decisions made during work
 - Verification results
@@ -28,3 +39,4 @@ This is separate from [[!2 Briefings/Index]], which is for bot outputs and repor
 - Bot briefings
 - Raw research dumps
 - Long-term knowledge pages
+- Session narrative that belongs in a project `HANDOFF.md`

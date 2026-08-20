@@ -12,7 +12,7 @@ Read this first. Then follow the links.
 - [[ASK-AI]] - copy-paste prompts for AI agents
 - [[Home]] - human dashboard and setup checklist
 - [[AGENTS]] - rules and protocols for AI agents
-- [[NOW]] - active projects, blockers, next actions
+- [[NOW]] - status board: Top 3, short rows, blockers
 - [[Backlog]] - planned work that is not active yet
 
 ## Daily Context
