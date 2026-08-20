@@ -32,7 +32,7 @@ Start here when you open the vault.
 
 | Area | Link | Purpose |
 |---|---|---|
-| Current state | [[NOW]] | What is active right now |
+| Status board | [[NOW]] | Top 3, short rows, blockers |
 | Planned work | [[Backlog]] | What is later, not now |
 | Projects | [[Projects/Index]] | Active, paused, finished work |
 | Knowledge | [[Knowledge/Index]] | Long-term reference |

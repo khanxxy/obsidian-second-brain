@@ -21,9 +21,9 @@ See also [[AGENTS]] for the full session protocol.
 
 Agents usually have no reliable memory between sessions. This vault creates memory through files:
 
-- `NOW.md` = current project state
-- `Projects/<Project>/HANDOFF.md` = what the last agent did and what comes next
-- `!1 Work Log/` = session history
+- `NOW.md` = status board
+- `Projects/<Project>/HANDOFF.md` = journal: what the last agent did and what comes next
+- `!1 Work Log/` = session evidence
 - `Backlog.md` = later, not now
 - `Knowledge/` = durable concepts
 

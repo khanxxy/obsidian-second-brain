@@ -6,6 +6,14 @@ Update this when you change folder structure, rename files, add templates, or ch
 
 ---
 
+## 2026-08-20 - status board and proof
+
+- `NOW.md` is a status board: Top 3 first, short rows, visible blocker marker, no per-row HANDOFF links.
+- `HANDOFF.md` is the journal. `!1 Work Log/` is session evidence. `!2 Briefings/` stays bot-output only.
+- `AGENTS.md` and the vault skill now include task-start definition of done and Done-means-proof.
+- Added slim companion note `Agents/Done Means Proof.md`. No hook scripts.
+- Map one-liners in `README.md`, `START-HERE.md`, `VAULT.md`, `Home.md`, and `AI-Learnings/AI Rules.md` now match.
+
 ## 2026-05-08 - onboarding guide
 
 - Added `ASK-AI.md` with copy-paste prompts for setup, first project, continuing work, vault summaries, imports, and skill installation.

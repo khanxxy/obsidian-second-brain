@@ -18,9 +18,9 @@ This vault gives humans and AI agents one shared source of truth:
 
 - `VAULT.md` is the map.
 - `AGENTS.md` is the operating manual.
-- `NOW.md` is the current state.
-- `Projects/<Project>/HANDOFF.md` keeps agent continuity.
-- `!1 Work Log/` records real sessions.
+- `NOW.md` is the status board.
+- `Projects/<Project>/HANDOFF.md` is the journal.
+- `!1 Work Log/` records session evidence.
 - `!2 Briefings/` stores bot output and daily reports.
 - `Backlog.md` holds planned work.
 - `Knowledge/` becomes the long-term wiki.
@@ -48,9 +48,9 @@ Read AGENTS.md and VAULT.md first. Then help me continue my current project.
 
 At the end of every agent session, verify that the agent updated:
 
-- `NOW.md`
-- `Projects/<Project>/HANDOFF.md`
-- `!1 Work Log/YYYY-MM-DD.md`
+- `NOW.md` (short status-board row only)
+- `Projects/<Project>/HANDOFF.md` (journal entry)
+- `!1 Work Log/YYYY-MM-DD.md` (session evidence)
 
 If those three files were not updated, the session is not finished.
 
@@ -99,7 +99,7 @@ Use `Knowledge/raw/` for immutable sources and domain folders like `Knowledge/AI
 ```text
 AGENTS.md                  Agent rules and protocols
 VAULT.md                   Central entry point
-NOW.md                     Current projects, blockers, next actions
+NOW.md                     Status board: Top 3, short rows, blockers
 Backlog.md                 Planned work not active yet
 Home.md                    Human-facing start page
 Changelog.md               Structural vault changes
