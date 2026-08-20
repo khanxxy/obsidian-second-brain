@@ -13,6 +13,7 @@ This area is optional at first. Keep it small until you actually run automations
 - [[Agents/Active Bots]] - running automations
 - [[AI-Learnings/AI Rules]] - established lessons for agents
 - [[Agents/Skills/your-vault/SKILL]] - installable vault skill
+- [[Agents/Done Means Proof]] - short quality law: done means measured proof
 
 ---
 

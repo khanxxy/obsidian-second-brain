@@ -21,9 +21,9 @@ Read README.md, START-HERE.md, VAULT.md, and AGENTS.md first. Then explain what 
 
 The agent should explain the workflow before editing anything:
 
-- `NOW.md` = current state
-- `Projects/<Project>/HANDOFF.md` = continuity between sessions
-- `!1 Work Log/` = session history
+- `NOW.md` = status board (Top 3, short rows, blockers)
+- `Projects/<Project>/HANDOFF.md` = journal between sessions
+- `!1 Work Log/` = session evidence
 - `Backlog.md` = later, not now
 - `Knowledge/` = durable knowledge
 
@@ -106,14 +106,16 @@ Open:
 NOW.md
 ```
 
-Replace the example project row with your real project.
+Replace the example project row with your real project. Keep the row short.
 
-`NOW.md` answers:
+`NOW.md` is a status board. It answers:
 
 - What is active?
 - What is the next action?
 - What is blocked?
 - Who worked on it last?
+
+Full state belongs in the project `HANDOFF.md`. Do not paste the journal into `NOW.md`.
 
 ---
 
@@ -192,11 +194,11 @@ HANDOFF.md
 
 | Thing | File or folder |
 |---|---|
-| Active work | `NOW.md` |
+| Status board | `NOW.md` |
 | Later work | `Backlog.md` |
 | Project details | `Projects/<Project>/Context.md` |
-| Agent continuity | `Projects/<Project>/HANDOFF.md` |
-| Session history | `!1 Work Log/` |
+| Journal | `Projects/<Project>/HANDOFF.md` |
+| Session evidence | `!1 Work Log/` |
 | Bot reports | `!2 Briefings/` |
 | Durable knowledge | `Knowledge/` |
 | Raw unsorted notes | `Inbox/` |

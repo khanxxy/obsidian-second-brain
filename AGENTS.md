@@ -37,7 +37,7 @@ Do not silently fill the vault with fake content. Keep the first setup small and
 Suggested first response:
 
 ```text
-This is an Obsidian Second Brain template for working with AI agents. The main workflow is: keep current state in NOW.md, keep project continuity in each project HANDOFF.md, and record sessions in !1 Work Log. I will first help you set up one real project. What should your first project be called, and what is its one-sentence goal?
+This is an Obsidian Second Brain template for working with AI agents. The main workflow is: keep a short status board in NOW.md, keep the journal in each project HANDOFF.md, and record session evidence in !1 Work Log. I will first help you set up one real project. What should your first project be called, and what is its one-sentence goal?
 ```
 
 ---
@@ -48,8 +48,8 @@ At the start of a vault-related session, read in this order:
 
 1. `VAULT.md` - map of the vault
 2. `AGENTS.md` - rules and protocols
-3. `NOW.md` - active work, blockers, next actions
-4. `!1 Work Log/<today>.md` - what already happened today, if it exists
+3. `NOW.md` - status board: Top 3, short rows, blockers
+4. `!1 Work Log/<today>.md` - session evidence for today, if it exists
 5. `AI-Learnings/AI Rules.md` - established agent lessons
 6. For project work: `Projects/<Project>/Context.md`
 7. For project work: `Projects/<Project>/HANDOFF.md`
@@ -80,23 +80,60 @@ Do not answer current-state questions from memory. Read the file.
 
 ---
 
+## Task Start - Definition Of Done
+
+Before building, write one sentence: what done looks like, and how it will be proven (test, screenshot, live run on fresh data).
+
+If that sentence cannot be formed, ask one question instead of guessing.
+
+---
+
+## Done Means Proof
+
+Done means freshly measured proof. A confident summary is not done.
+
+- Numbers, IDs, URLs, and prices are re-measured or labeled unverified. Never from memory.
+- Known gates are not silently skipped. Chat approval ("go") does not skip them. Name open gates in 1-2 lines.
+- If the prescribed tool is dead, stop and say so. Do not silently swap it.
+- Preview or draft is not review. Gates run on the current artifact before you show it as finished.
+- Green tests and typecheck are necessary, never sufficient.
+- Before claiming done on project work, name applicable quality gates and skipped gates with reasons.
+- Project work still needs:
+  - correctness vs reality
+  - independent review when code changed
+  - a UI check if UI was touched
+  - a run on fresh real data, not the example used while building
+
+Do not add hook scripts or machine-specific enforcement. Name the gates. Run them. Record the proof.
+
+A short companion note lives at `Agents/Done Means Proof.md`.
+
+---
+
 ## Session End - Mandatory Handoff
 
-Before ending any meaningful project session, update these three files:
+Before ending any meaningful project session, update these three files. They have different jobs. Do not dump the same text into all three.
 
-### 1. `NOW.md`
+### 1. `NOW.md` - status board, not a journal
 
-Update the project row:
+Keep it small (target under 8 KB). Details never accumulate here.
 
-- Status
-- Next Action
-- Blocker
-- Last Agent
-- Updated date
+Refresh only:
 
-### 2. `Projects/<Project>/HANDOFF.md`
+- Top 3, if priorities changed
+- The project row: Status, Next Action, Blocker, Last Agent, Updated
+- Waiting On / Recently Finished, if needed, kept short
 
-Add a new entry at the top:
+Rules:
+
+- Active-project rows: max two short sentences. Full state lives in the project `HANDOFF.md`.
+- Do not put a HANDOFF link in every NOW row.
+- Mark hard blockers with ⛔ or the word Blocker.
+- Do not write session narrative here.
+
+### 2. `Projects/<Project>/HANDOFF.md` - the journal
+
+One entry per meaningful session, newest on top.
 
 ```markdown
 ## YYYY-MM-DD HH:MM - <Agent Name>
@@ -108,9 +145,11 @@ Add a new entry at the top:
 
 Keep the last 5 entries visible. Move older entries to `## Archive`.
 
-### 3. `!1 Work Log/YYYY-MM-DD.md`
+### 3. `!1 Work Log/YYYY-MM-DD.md` - session evidence
 
 If today's file does not exist, copy `!1 Work Log/template.md`.
+
+This is session evidence, not a diary and not a briefing dump. Never put human or agent sessions in `!2 Briefings/`.
 
 Add a session entry under `## Sessions Today`:
 
@@ -149,11 +188,9 @@ Golden rule: if a TODO is mentioned in chat and lands nowhere in the vault, it d
 
 ## Work Log vs Briefings
 
-- `!1 Work Log/` is for human or agent sessions, commits, decisions, and operational notes.
-- `!2 Briefings/` is for bot output, automated reports, daily digests, and feeds.
+- `!1 Work Log/` is session evidence: human or agent sessions, commits, decisions, and operational notes. If today's file is missing, create it from the template.
+- `!2 Briefings/` is bot-output only: automated reports, daily digests, and feeds. Never put human or agent sessions there.
 - `Changelog.md` is for structural vault changes: new templates, renamed folders, changed rules.
-
-Do not write normal code-session summaries into `!2 Briefings/`.
 
 ---
 
@@ -247,6 +284,7 @@ The skill is not a replacement for this file. `AGENTS.md` remains the source of 
 - Do not make "while you're at it" changes.
 - Do not add frameworks, plugins, or abstractions without a clear need.
 - Do not skip hooks or checks.
+- Do not treat `NOW.md` as a journal.
 - Do not leave TODOs only in chat.
 - Do not report success without verification.
 - Do not write private data into this public template.
