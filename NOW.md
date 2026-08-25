@@ -2,13 +2,13 @@
 
 What is happening right now.
 
-This is the single source of truth for active work. Keep it short. Details belong in project `HANDOFF.md` files.
+This is the status board for active work. Keep it short. Details belong in the project handoff, not here.
 
 ---
 
 ## Top 3 Now
 
-| Priority | Project | Why now | Next entry point |
+| Priority | Project | Why now | Next action |
 |---|---|---|---|
 | 1 | [[Projects/Index|First Project]] | Replace this row with your current focus. | Copy `Projects/.template/` and fill `Context.md`. |
 | 2 | | | |
@@ -38,4 +38,4 @@ This is the single source of truth for active work. Keep it short. Details belon
 
 ## Agent Rule
 
-At the end of every project session, update the relevant row above and link the project `HANDOFF.md`.
+At the end of every project session, update the relevant row above, then write the entry in the project handoff.
