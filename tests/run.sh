@@ -24,6 +24,9 @@ new_vault() {
 
   git clone --quiet "$REPO_ROOT" "$path"
   cp "$REPO_ROOT"/scripts/*.sh "$path/scripts/"
+  if [[ -z "$(git -C "$path" branch --show-current)" ]]; then
+    git -C "$path" switch --quiet -c test-fixture
+  fi
   git -C "$path" config user.name "Test User"
   git -C "$path" config user.email "test@example.invalid"
   printf '%s\n' "$path"
@@ -129,6 +132,7 @@ test_vault_finish_does_not_push_by_default() {
   git clone --quiet --bare "$vault" "$remote"
   git -C "$vault" remote set-url origin "$remote"
   branch="$(git -C "$vault" branch --show-current)"
+  git -C "$vault" branch --set-upstream-to="origin/$branch" "$branch" >/dev/null
   remote_before="$(git -C "$remote" rev-parse "refs/heads/$branch")"
 
   printf 'requested change\n' > "$vault/requested.txt"
@@ -197,6 +201,7 @@ test_vault_finish_pushes_only_with_flag() {
   git clone --quiet --bare "$vault" "$remote"
   git -C "$vault" remote set-url origin "$remote"
   branch="$(git -C "$vault" branch --show-current)"
+  git -C "$vault" branch --set-upstream-to="origin/$branch" "$branch" >/dev/null
   printf 'requested change\n' > "$vault/requested.txt"
 
   bash "$vault/scripts/vault-finish.sh" --push "test: pushed commit" requested.txt >/dev/null 2>&1
@@ -225,6 +230,7 @@ test_vault_finish_retries_a_pending_push() {
   git clone --quiet --bare "$vault" "$remote"
   git -C "$vault" remote set-url origin "$remote"
   branch="$(git -C "$vault" branch --show-current)"
+  git -C "$vault" branch --set-upstream-to="origin/$branch" "$branch" >/dev/null
   remote_before="$(git -C "$remote" rev-parse "refs/heads/$branch")"
   printf 'requested change\n' > "$vault/requested.txt"
 
