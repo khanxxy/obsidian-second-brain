@@ -170,7 +170,7 @@ bash scripts/vault-prep.sh
 After edits:
 
 ```bash
-bash scripts/vault-finish.sh "vault: short description" file1 file2
+bash scripts/vault-finish.sh --push "vault: short description" file1 file2
 ```
 
 Status check:
@@ -178,6 +178,14 @@ Status check:
 ```bash
 bash scripts/vault-status.sh
 ```
+
+Health check:
+
+```bash
+bash scripts/vault-health.sh
+```
+
+`vault-finish.sh` requires explicit paths, refuses pre-existing staged changes, and keeps commits local unless `--push` is present.
 
 Common failure modes:
 

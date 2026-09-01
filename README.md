@@ -72,7 +72,14 @@ This is enough for daily work.
 
 ### Level 2: Git Sync
 
-Use `scripts/vault-prep.sh`, `scripts/vault-finish.sh`, and `scripts/vault-status.sh` before and after edits. This lets multiple devices or agents work on the same vault.
+Run `scripts/vault-prep.sh` before edits. Commit named paths with `scripts/vault-finish.sh`; add `--push` only when you want the script to push. Use `scripts/vault-status.sh` to inspect the current branch and upstream.
+
+```bash
+bash scripts/vault-finish.sh "vault: short description" file1 file2
+bash scripts/vault-finish.sh --push "vault: short description" file1 file2
+```
+
+`vault-finish.sh` stops if files are already staged. It never stages the whole vault implicitly.
 
 ### Level 3: Install The Vault Skill
 
@@ -84,6 +91,8 @@ bash scripts/install-skill.sh
 
 Then skill-capable agents can auto-load the vault workflow when the task mentions projects, handoffs, work logs, briefings, TODOs, or the knowledge wiki.
 
+The installer writes this vault's actual path into the installed skill. It stops if a different `SKILL.md` already exists.
+
 ### Level 4: Bots And Briefings
 
 Put automated reports in `!2 Briefings/`. Keep human and agent work in `!1 Work Log/`.
@@ -91,6 +100,14 @@ Put automated reports in `!2 Briefings/`. Keep human and agent work in `!1 Work 
 ### Level 5: Knowledge Pipeline
 
 Use `Knowledge/raw/` for immutable sources and domain folders like `Knowledge/AI/` or `Knowledge/Business/` for distilled concept pages. Read `Knowledge/SCHEMA.md` before writing durable knowledge.
+
+### Health Check
+
+```bash
+bash scripts/vault-health.sh
+```
+
+The check reports missing core files, unresolved wiki-links, incomplete active-project rows, stale project handoffs, and a missing work log when `NOW.md` shows work dated today.
 
 ---
 
@@ -127,6 +144,7 @@ Agents/                    Bots, MCPs, sync, skills
 AI-Learnings/              Lessons and rules for agents
 Inbox/                     Unsorted captures
 scripts/                   Git sync and skill install helpers
+tests/                     Integration and privacy checks
 ```
 
 ---

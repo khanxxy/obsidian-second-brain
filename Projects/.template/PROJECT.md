@@ -8,8 +8,8 @@
 _Was ist es, warum existiert es, seit wann?_
 
 ## Team
-- [[Ich]] — Rolle
-- [[Person]] — Rolle
+- [[People/Me|Ich]] — Rolle
+- [[People/Index|Person]] — Rolle
 
 ## Key Links
 - [[Voice]] — Wie dieses Projekt kommuniziert

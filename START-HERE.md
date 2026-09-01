@@ -161,6 +161,18 @@ bash scripts/install-skill.sh your-vault --claude
 
 The skill helps agents auto-load the vault workflow when a task mentions projects, handoffs, work logs, briefings, TODOs, or knowledge.
 
+The installer writes the current vault path into the installed skill. If a different skill already exists at the destination, it stops without replacing it.
+
+---
+
+## 8. Run The Health Check
+
+```bash
+bash scripts/vault-health.sh
+```
+
+Fix each reported item before relying on the vault handoff. A healthy template ends with `RESULT PASS: 0 findings`.
+
 ---
 
 ## Daily Use

@@ -81,10 +81,12 @@ bash scripts/vault-prep.sh
 After edits:
 
 ```bash
-bash scripts/vault-finish.sh "vault: short description" file1 file2
+bash scripts/vault-finish.sh --push "vault: short description" file1 file2
 ```
 
 If Git has a conflict, stop and report it. Do not overwrite user work.
+
+Run `bash scripts/vault-health.sh` to check core files, wiki-links, active-project rows, work-log continuity, and stale handoffs.
 
 ## Knowledge
 

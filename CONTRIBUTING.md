@@ -27,3 +27,16 @@ This is a template vault — contributions welcome.
 - All files in English
 - Minimal structure — only add what's actually needed
 - Wiki-links (`[[like this]]`) for internal navigation
+
+## Checks
+
+Run these before opening a pull request:
+
+```bash
+bash -n scripts/*.sh tests/*.sh
+bash tests/run.sh
+bash scripts/vault-health.sh
+bash tests/privacy.sh
+```
+
+CI also runs ShellCheck and a Python syntax check.

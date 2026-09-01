@@ -6,6 +6,14 @@ Update this when you change folder structure, rename files, add templates, or ch
 
 ---
 
+## 2026-09-01 - safety and freshness checks
+
+- `vault-finish.sh` now requires explicit paths, refuses existing staged changes, and pushes only with `--push`.
+- `install-skill.sh` writes the actual vault path and refuses to replace a different installed skill.
+- Added `vault-health.sh` for required files, wiki-links, active-project rows, work-log continuity, and stale handoffs.
+- Added integration tests, privacy checks, and GitHub Actions CI.
+- Corrected two unresolved template links in `Projects/.template/PROJECT.md`.
+
 ## 2026-05-08 - onboarding guide
 
 - Added `ASK-AI.md` with copy-paste prompts for setup, first project, continuing work, vault summaries, imports, and skill installation.
